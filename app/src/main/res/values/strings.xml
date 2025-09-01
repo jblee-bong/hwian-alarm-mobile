@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name"> AI 레인보우 안심서비스</string>
+    <string name="main_btn">시작</string>
+    <string name="main_delete_btn">종료</string>
+</resources>
